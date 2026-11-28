@@ -1,0 +1,10 @@
+[project]
+name = "payment-monitor"
+version = "0.1.0"
+description = "SQL rules that flag suspicious card payments, with Telegram alerts and a daily dashboard"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
